@@ -14,5 +14,6 @@
       "--background-index",
       "--query-driver=**",
       "--compile-commands-dir=c:\\Users\\SHUO\\Desktop\\DIY\\P4-Vision-ST7102-IDF6.1\\p4-vision\\build"
-    ]
+    ],
+    "idf.currentSetup": "D:\\ESP_IDF\\v6.1\\esp-idf"
 }
