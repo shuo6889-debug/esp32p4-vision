@@ -1,0 +1,7 @@
+{
+  "base_url": "https://api.siliconflow.cn/v1",
+  "stt_model": "FunAudioLLM/SenseVoiceSmall",
+  "chat_model": "Qwen/Qwen3.8-27B",
+  "tts_model": "FunAudioLLM/CosyVoice2-0.5B",
+  "voice": "FunAudioLLM/CosyVoice2-0.5B:alex"
+}

@@ -1,0 +1,7 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+private.*
+__pycache__/
+*.nvs.bin
